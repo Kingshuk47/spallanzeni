@@ -11,7 +11,7 @@
 <link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header>
@@ -104,9 +104,18 @@
     <h2>Book a demo</h2>
     <p>Tell us your child's grade and a time that suits you. We will contact you to confirm.</p>
     <div class="scene" data-art="booking"></div>
-    <p><a href="https://docs.google.com/forms/d/e/1FAIpQLScntJUP0xf2AIE7JS8sjXS04scsXApDM1k5Y0QePD69jsTshw/viewform" target="_blank" rel="noopener">Open the form in a new tab</a></p>
   </div>
-  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScntJUP0xf2AIE7JS8sjXS04scsXApDM1k5Y0QePD69jsTshw/viewform?embedded=true" title="Demo booking form" loading="lazy">Loading the form.</iframe>
+  <form id="bookForm" action="https://docs.google.com/forms/d/e/1FAIpQLScntJUP0xf2AIE7JS8sjXS04scsXApDM1k5Y0QePD69jsTshw/formResponse" method="post">
+    <label>Parent or guardian name<input name="entry.1202592948" autocomplete="name" required maxlength="80"></label>
+    <label>Phone or WhatsApp number<input name="entry.2125547156" type="tel" autocomplete="tel" required minlength="7" maxlength="20" pattern="[0-9+() \-]+"></label>
+    <label>Email address<input name="entry.1063363927" type="email" autocomplete="email" required maxlength="120"></label>
+    <label>Child's grade<select name="entry.1437633931" required><option value="">Choose a grade</option><option>Grade 3</option><option>Grade 4</option><option>Grade 5</option><option>Grade 6</option><option>Grade 7</option><option>Grade 8</option></select></label>
+    <label>Preferred day and time, with your time zone<input name="entry.546816311" placeholder="Saturday, 11 am IST" required maxlength="120"></label>
+    <label class="hp" aria-hidden="true">Leave this empty<input id="hp" tabindex="-1" autocomplete="off"></label>
+    <button type="submit">Book my demo</button>
+    <p class="small">We use these details only to arrange your demo.</p>
+    <p id="bookMsg" role="status"></p>
+  </form>
 </section>
 
 <section id="contact" class="contact">
@@ -125,7 +134,8 @@
   <div id="stage"></div>
   <p id="fb" aria-live="polite"></p>
 </dialog>
-<script src="art.js?v=3"></script>
-<script src="games.js?v=3"></script>
+<script src="art.js?v=5"></script>
+<script src="games.js?v=5"></script>
+<script src="book.js?v=5"></script>
 </body>
 </html>
