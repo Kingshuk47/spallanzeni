@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spallanzeni | Learning games for Grades 6-8</title>
-<meta name="description" content="Spallanzeni makes hands-on learning games in maths, science, coding and India for students in Grades 6 to 8.">
-<meta property="og:title" content="Spallanzeni | Learning games for Grades 6-8">
+<title>Spallanzeni | Learning games for Grades 3-8</title>
+<meta name="description" content="Spallanzeni makes hands-on learning games in maths, science, coding and India for students in Grades 3 to 8.">
+<meta property="og:title" content="Spallanzeni | Learning games for Grades 3-8">
 <meta property="og:description" content="Play 12 games in maths, science, coding and India.">
 <meta property="og:image" content="https://spallanzeni.com/assets/logo.png">
 <link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header>
@@ -28,7 +28,7 @@
 <section class="hero">
   <div class="hero-copy">
     <h1>Don't just read it. Play with it.</h1>
-    <p>Spallanzeni turns Grade 6-8 maths, science, coding and India into games where you move things, test ideas and find out why.</p>
+    <p>Spallanzeni turns Grade 3-8 maths, science, coding and India into games where you move things, test ideas and find out why.</p>
     <p class="actions"><a class="btn blue" href="#games">Play the games</a> <a class="btn line" href="#parents">For parents</a></p>
   </div>
   <div class="hero-play" aria-label="Quick puzzle">
@@ -38,8 +38,12 @@
 </section>
 
 <section id="games" class="games">
-  <h2>12 games you can play now</h2>
+  <h2>12 games, two levels each</h2>
   <p class="sub">No sign-up. Works on a phone, tablet or computer.</p>
+  <div class="bands" role="group" aria-label="Choose your grades">
+    <button type="button" data-band="3-5" aria-pressed="false"><b>Grades 3-5</b><span>Times tables, missing numbers, first steps in code</span></button>
+    <button type="button" data-band="6-8" aria-pressed="true"><b>Grades 6-8</b><span>Equations, loops, ciphers, speed and discounts</span></button>
+  </div>
   <div class="filters" role="group" aria-label="Filter by subject">
     <button aria-pressed="true" data-f="all">All</button>
     <button aria-pressed="false" data-f="Maths">Maths</button>
@@ -88,7 +92,7 @@
 <section id="contact" class="contact">
   <img src="assets/mark.png" alt="">
   <h2>Talk to us</h2>
-  <p>Parents, teachers and schools: we would like to hear what your Grade 6-8 learners find hard.</p>
+  <p>Parents, teachers and schools: we would like to hear what your Grade 3-8 learners find hard.</p>
   <p><a class="btn white" href="mailto:contact@spallanzeni.com">contact@spallanzeni.com</a></p>
 </section>
 </main>
@@ -101,6 +105,6 @@
   <div id="stage"></div>
   <p id="fb" aria-live="polite"></p>
 </dialog>
-<script src="games.js"></script>
+<script src="games.js?v=2"></script>
 </body>
 </html>
