@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spallanzeni | Learning games for Grades 6-8</title>
+<meta name="description" content="Spallanzeni makes hands-on learning games in maths, science, coding and India for students in Grades 6 to 8.">
+<meta property="og:title" content="Spallanzeni | Learning games for Grades 6-8">
+<meta property="og:description" content="Play 12 games in maths, science, coding and India.">
+<meta property="og:image" content="https://spallanzeni.com/assets/logo.png">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="#top" class="brand"><img src="assets/logo.png" alt="Spallanzeni"></a>
+  <nav>
+    <a href="#games">Games</a>
+    <a href="#try">At home</a>
+    <a href="#parents">Parents</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <h1>Don't just read it. Play with it.</h1>
+    <p>Spallanzeni turns Grade 6-8 maths, science, coding and India into games where you move things, test ideas and find out why.</p>
+    <p class="actions"><a class="btn blue" href="#games">Play the games</a> <a class="btn line" href="#parents">For parents</a></p>
+  </div>
+  <div class="hero-play" aria-label="Quick puzzle">
+    <div class="leaf top"><p>What comes next?</p><p class="seq" id="heroSeq"></p></div>
+    <div class="leaf bottom"><div id="heroOpts" class="opts"></div><p id="heroMsg" aria-live="polite">Pick an answer.</p></div>
+  </div>
+</section>
+
+<section id="games" class="games">
+  <h2>12 games you can play now</h2>
+  <p class="sub">No sign-up. Works on a phone, tablet or computer.</p>
+  <div class="filters" role="group" aria-label="Filter by subject">
+    <button aria-pressed="true" data-f="all">All</button>
+    <button aria-pressed="false" data-f="Maths">Maths</button>
+    <button aria-pressed="false" data-f="Science">Science</button>
+    <button aria-pressed="false" data-f="Coding">Coding</button>
+    <button aria-pressed="false" data-f="India">India</button>
+  </div>
+  <div id="grid" class="grid"></div>
+</section>
+
+<section id="try" class="try">
+  <h2>Off the screen, too</h2>
+  <p class="sub">Four investigations to do at home. Write down what you predict before you look.</p>
+  <div class="tries">
+    <details><summary>Grow with me</summary><p>Plant two moong seeds, one in sunlight and one in a dark cupboard. Measure both every Sunday for four weeks and photograph them. Plot height against days, then explain the difference.</p></details>
+    <details><summary>Water cycle in a bag</summary><p>Put a little coloured water in a zip bag, seal it and tape it to a sunny window. Over a few hours, mark where droplets form. Is the colour in the droplets? Why not?</p></details>
+    <details><summary>Shadow lab</summary><p>Shine a torch on a pencil held upright. Change the distance and the angle, and measure the shadow each time. Which change matters more?</p></details>
+    <details><summary>Bird log</summary><p>Watch one window or balcony for ten minutes at the same time each day. Tally the birds you see or hear. After two weeks, find the most common visitor and suggest why it comes.</p></details>
+  </div>
+</section>
+
+<section class="next">
+  <h2>Being built next</h2>
+  <ul>
+    <li>Festival studio: design for Durga Puja, Diwali, Eid and Pongal</li>
+    <li>Kitchen ratios: scale a family recipe</li>
+    <li>Moon diary: record the real sky for a month</li>
+    <li>Build a house: floor plans, area and budget</li>
+    <li>Sound story: score a silent film and see the waves</li>
+    <li>Animal motion: measure your own speed like a frog or snake</li>
+    <li>Yoga and anatomy: which muscles hold each pose</li>
+    <li>Monster genetics: cross traits and predict offspring</li>
+  </ul>
+</section>
+
+<section id="parents" class="parents">
+  <h2>For parents</h2>
+  <div class="cols">
+    <div><h3>Think first, then tap</h3><p>Every game gives a reason with its answer, so a wrong try still teaches something.</p></div>
+    <div><h3>Rooted in India</h3><p>A thali, a train from Kolkata to Delhi, a sabzi market with Bengali and Hindi words.</p></div>
+    <div><h3>Nothing collected</h3><p>The games ask for no account, name or photo. Stars are saved only on your own device.</p></div>
+  </div>
+  <p class="ask">Ask your child to explain one game to you tonight. If they can teach it, they have learnt it.</p>
+</section>
+
+<section id="contact" class="contact">
+  <img src="assets/mark.png" alt="">
+  <h2>Talk to us</h2>
+  <p>Parents, teachers and schools: we would like to hear what your Grade 6-8 learners find hard.</p>
+  <p><a class="btn white" href="mailto:contact@spallanzeni.com">contact@spallanzeni.com</a></p>
+</section>
+</main>
+
+<footer><p>© <span id="yr"></span> Spallanzeni</p></footer>
+
+<dialog id="player" aria-labelledby="gTitle">
+  <div class="bar"><h2 id="gTitle"></h2><span id="gStars"></span><button id="close">Close</button></div>
+  <p id="gHow"></p>
+  <div id="stage"></div>
+  <p id="fb" aria-live="polite"></p>
+</dialog>
+<script src="games.js"></script>
+</body>
+</html>
