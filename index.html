@@ -11,7 +11,7 @@
 <link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header>
@@ -21,6 +21,7 @@
     <a href="#try">At home</a>
     <a href="#parents">Parents</a>
     <a href="#contact">Contact</a>
+    <a class="cta" href="#demo">Book a demo</a>
   </nav>
 </header>
 
@@ -29,11 +30,19 @@
   <div class="hero-copy">
     <h1>Don't just read it. Play with it.</h1>
     <p>Spallanzeni turns Grade 3-8 maths, science, coding and India into games where you move things, test ideas and find out why.</p>
-    <p class="actions"><a class="btn blue" href="#games">Play the games</a> <a class="btn line" href="#parents">For parents</a></p>
+    <p class="actions"><a class="btn blue" href="#demo">Book a demo</a> <a class="btn line" href="#games">Play the games</a></p>
   </div>
-  <div class="hero-play" aria-label="Quick puzzle">
-    <div class="leaf top"><p>What comes next?</p><p class="seq" id="heroSeq"></p></div>
-    <div class="leaf bottom"><div id="heroOpts" class="opts"></div><p id="heroMsg" aria-live="polite">Pick an answer.</p></div>
+  <div class="scene" data-art="hero"></div>
+</section>
+
+<section class="quick" aria-labelledby="qTitle">
+  <div class="scene" data-art="puzzle"></div>
+  <div>
+    <h2 id="qTitle">Try one right now</h2>
+    <div class="hero-play">
+      <div class="leaf top"><p>What comes next?</p><p class="seq" id="heroSeq"></p></div>
+      <div class="leaf bottom"><div id="heroOpts" class="opts"></div><p id="heroMsg" aria-live="polite">Pick an answer.</p></div>
+    </div>
   </div>
 </section>
 
@@ -58,10 +67,10 @@
   <h2>Off the screen, too</h2>
   <p class="sub">Four investigations to do at home. Write down what you predict before you look.</p>
   <div class="tries">
-    <details><summary>Grow with me</summary><p>Plant two moong seeds, one in sunlight and one in a dark cupboard. Measure both every Sunday for four weeks and photograph them. Plot height against days, then explain the difference.</p></details>
-    <details><summary>Water cycle in a bag</summary><p>Put a little coloured water in a zip bag, seal it and tape it to a sunny window. Over a few hours, mark where droplets form. Is the colour in the droplets? Why not?</p></details>
-    <details><summary>Shadow lab</summary><p>Shine a torch on a pencil held upright. Change the distance and the angle, and measure the shadow each time. Which change matters more?</p></details>
-    <details><summary>Bird log</summary><p>Watch one window or balcony for ten minutes at the same time each day. Tally the birds you see or hear. After two weeks, find the most common visitor and suggest why it comes.</p></details>
+    <details><summary><span class="mini" data-art="grow"></span>Grow with me</summary><p>Plant two moong seeds, one in sunlight and one in a dark cupboard. Measure both every Sunday for four weeks and photograph them. Plot height against days, then explain the difference.</p></details>
+    <details><summary><span class="mini" data-art="bag"></span>Water cycle in a bag</summary><p>Put a little coloured water in a zip bag, seal it and tape it to a sunny window. Over a few hours, mark where droplets form. Is the colour in the droplets? Why not?</p></details>
+    <details><summary><span class="mini" data-art="shadow"></span>Shadow lab</summary><p>Shine a torch on a pencil held upright. Change the distance and the angle, and measure the shadow each time. Which change matters more?</p></details>
+    <details><summary><span class="mini" data-art="birds"></span>Bird log</summary><p>Watch one window or balcony for ten minutes at the same time each day. Tally the birds you see or hear. After two weeks, find the most common visitor and suggest why it comes.</p></details>
   </div>
 </section>
 
@@ -81,12 +90,23 @@
 
 <section id="parents" class="parents">
   <h2>For parents</h2>
+  <div class="scene wide" data-art="parents"></div>
   <div class="cols">
     <div><h3>Think first, then tap</h3><p>Every game gives a reason with its answer, so a wrong try still teaches something.</p></div>
     <div><h3>Rooted in India</h3><p>A thali, a train from Kolkata to Delhi, a sabzi market with Bengali and Hindi words.</p></div>
-    <div><h3>Nothing collected</h3><p>The games ask for no account, name or photo. Stars are saved only on your own device.</p></div>
+    <div><h3>Private play</h3><p>The games ask for no account, name or photo. Stars stay on your device. If you book a demo, we use the details you enter only to arrange it.</p></div>
   </div>
   <p class="ask">Ask your child to explain one game to you tonight. If they can teach it, they have learnt it.</p>
+</section>
+
+<section id="demo" class="demo">
+  <div class="demo-copy">
+    <h2>Book a demo</h2>
+    <p>Tell us your child's grade and a time that suits you. We will contact you to confirm.</p>
+    <div class="scene" data-art="booking"></div>
+    <p><a href="https://docs.google.com/forms/d/e/1FAIpQLScntJUP0xf2AIE7JS8sjXS04scsXApDM1k5Y0QePD69jsTshw/viewform" target="_blank" rel="noopener">Open the form in a new tab</a></p>
+  </div>
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScntJUP0xf2AIE7JS8sjXS04scsXApDM1k5Y0QePD69jsTshw/viewform?embedded=true" title="Demo booking form" loading="lazy">Loading the form.</iframe>
 </section>
 
 <section id="contact" class="contact">
@@ -105,6 +125,7 @@
   <div id="stage"></div>
   <p id="fb" aria-live="polite"></p>
 </dialog>
-<script src="games.js?v=2"></script>
+<script src="art.js?v=3"></script>
+<script src="games.js?v=3"></script>
 </body>
 </html>

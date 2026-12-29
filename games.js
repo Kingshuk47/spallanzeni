@@ -272,7 +272,7 @@ $('#close').onclick = () => $('#player').close();
 function cards(f) {
   $('#grid').replaceChildren(...GAMES.filter(g => f === 'all' || g.sub === f).map(g => {
     const c = el('button', { type: 'button', className: 'card', onclick: () => openGame(g) });
-    c.innerHTML = icon(g.id) + `<b>${g.name}</b><small>${(jr() && g.blurbJr) || g.blurb}</small><i>Play ${g.sub.toLowerCase() === 'india' ? 'India' : g.sub.toLowerCase()} game</i>`;
+    c.innerHTML = ART[g.id] + `<b>${g.name}</b><small>${(jr() && g.blurbJr) || g.blurb}</small><i>Play ${g.sub.toLowerCase() === 'india' ? 'India' : g.sub.toLowerCase()} game</i>`;
     return c;
   }));
 }
